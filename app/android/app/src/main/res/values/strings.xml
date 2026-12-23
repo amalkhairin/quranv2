@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_prayer_label">Jadwal Sholat</string>
+    <string name="widget_prayer_description">Waktu sholat berikutnya dengan hitung mundur dan jadwal hari ini</string>
+    <string name="widget_prayer_empty">Buka aplikasi Al-Quran sekali untuk memuat jadwal sholat</string>
+</resources>

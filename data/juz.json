@@ -1,0 +1,422 @@
+[
+  {
+    "juz": 1,
+    "start": {
+      "surah": 1,
+      "ayah": 1,
+      "inQuran": 1
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 141,
+      "inQuran": 148
+    },
+    "totalVerses": 148
+  },
+  {
+    "juz": 2,
+    "start": {
+      "surah": 2,
+      "ayah": 142,
+      "inQuran": 149
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 252,
+      "inQuran": 259
+    },
+    "totalVerses": 111
+  },
+  {
+    "juz": 3,
+    "start": {
+      "surah": 2,
+      "ayah": 253,
+      "inQuran": 260
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 92,
+      "inQuran": 385
+    },
+    "totalVerses": 126
+  },
+  {
+    "juz": 4,
+    "start": {
+      "surah": 3,
+      "ayah": 93,
+      "inQuran": 386
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 23,
+      "inQuran": 516
+    },
+    "totalVerses": 131
+  },
+  {
+    "juz": 5,
+    "start": {
+      "surah": 4,
+      "ayah": 24,
+      "inQuran": 517
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 147,
+      "inQuran": 640
+    },
+    "totalVerses": 124
+  },
+  {
+    "juz": 6,
+    "start": {
+      "surah": 4,
+      "ayah": 148,
+      "inQuran": 641
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 81,
+      "inQuran": 750
+    },
+    "totalVerses": 110
+  },
+  {
+    "juz": 7,
+    "start": {
+      "surah": 5,
+      "ayah": 82,
+      "inQuran": 751
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 110,
+      "inQuran": 899
+    },
+    "totalVerses": 149
+  },
+  {
+    "juz": 8,
+    "start": {
+      "surah": 6,
+      "ayah": 111,
+      "inQuran": 900
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 87,
+      "inQuran": 1041
+    },
+    "totalVerses": 142
+  },
+  {
+    "juz": 9,
+    "start": {
+      "surah": 7,
+      "ayah": 88,
+      "inQuran": 1042
+    },
+    "end": {
+      "surah": 8,
+      "ayah": 40,
+      "inQuran": 1200
+    },
+    "totalVerses": 159
+  },
+  {
+    "juz": 10,
+    "start": {
+      "surah": 8,
+      "ayah": 41,
+      "inQuran": 1201
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 92,
+      "inQuran": 1327
+    },
+    "totalVerses": 127
+  },
+  {
+    "juz": 11,
+    "start": {
+      "surah": 9,
+      "ayah": 93,
+      "inQuran": 1328
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 5,
+      "inQuran": 1478
+    },
+    "totalVerses": 151
+  },
+  {
+    "juz": 12,
+    "start": {
+      "surah": 11,
+      "ayah": 6,
+      "inQuran": 1479
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 52,
+      "inQuran": 1648
+    },
+    "totalVerses": 170
+  },
+  {
+    "juz": 13,
+    "start": {
+      "surah": 12,
+      "ayah": 53,
+      "inQuran": 1649
+    },
+    "end": {
+      "surah": 14,
+      "ayah": 52,
+      "inQuran": 1802
+    },
+    "totalVerses": 154
+  },
+  {
+    "juz": 14,
+    "start": {
+      "surah": 15,
+      "ayah": 1,
+      "inQuran": 1803
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 128,
+      "inQuran": 2029
+    },
+    "totalVerses": 227
+  },
+  {
+    "juz": 15,
+    "start": {
+      "surah": 17,
+      "ayah": 1,
+      "inQuran": 2030
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 74,
+      "inQuran": 2214
+    },
+    "totalVerses": 185
+  },
+  {
+    "juz": 16,
+    "start": {
+      "surah": 18,
+      "ayah": 75,
+      "inQuran": 2215
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 135,
+      "inQuran": 2483
+    },
+    "totalVerses": 269
+  },
+  {
+    "juz": 17,
+    "start": {
+      "surah": 21,
+      "ayah": 1,
+      "inQuran": 2484
+    },
+    "end": {
+      "surah": 22,
+      "ayah": 78,
+      "inQuran": 2673
+    },
+    "totalVerses": 190
+  },
+  {
+    "juz": 18,
+    "start": {
+      "surah": 23,
+      "ayah": 1,
+      "inQuran": 2674
+    },
+    "end": {
+      "surah": 25,
+      "ayah": 20,
+      "inQuran": 2875
+    },
+    "totalVerses": 202
+  },
+  {
+    "juz": 19,
+    "start": {
+      "surah": 25,
+      "ayah": 21,
+      "inQuran": 2876
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 55,
+      "inQuran": 3214
+    },
+    "totalVerses": 339
+  },
+  {
+    "juz": 20,
+    "start": {
+      "surah": 27,
+      "ayah": 56,
+      "inQuran": 3215
+    },
+    "end": {
+      "surah": 29,
+      "ayah": 45,
+      "inQuran": 3385
+    },
+    "totalVerses": 171
+  },
+  {
+    "juz": 21,
+    "start": {
+      "surah": 29,
+      "ayah": 46,
+      "inQuran": 3386
+    },
+    "end": {
+      "surah": 33,
+      "ayah": 30,
+      "inQuran": 3563
+    },
+    "totalVerses": 178
+  },
+  {
+    "juz": 22,
+    "start": {
+      "surah": 33,
+      "ayah": 31,
+      "inQuran": 3564
+    },
+    "end": {
+      "surah": 36,
+      "ayah": 27,
+      "inQuran": 3732
+    },
+    "totalVerses": 169
+  },
+  {
+    "juz": 23,
+    "start": {
+      "surah": 36,
+      "ayah": 28,
+      "inQuran": 3733
+    },
+    "end": {
+      "surah": 39,
+      "ayah": 31,
+      "inQuran": 4089
+    },
+    "totalVerses": 357
+  },
+  {
+    "juz": 24,
+    "start": {
+      "surah": 39,
+      "ayah": 32,
+      "inQuran": 4090
+    },
+    "end": {
+      "surah": 41,
+      "ayah": 46,
+      "inQuran": 4264
+    },
+    "totalVerses": 175
+  },
+  {
+    "juz": 25,
+    "start": {
+      "surah": 41,
+      "ayah": 47,
+      "inQuran": 4265
+    },
+    "end": {
+      "surah": 45,
+      "ayah": 37,
+      "inQuran": 4510
+    },
+    "totalVerses": 246
+  },
+  {
+    "juz": 26,
+    "start": {
+      "surah": 46,
+      "ayah": 1,
+      "inQuran": 4511
+    },
+    "end": {
+      "surah": 51,
+      "ayah": 30,
+      "inQuran": 4705
+    },
+    "totalVerses": 195
+  },
+  {
+    "juz": 27,
+    "start": {
+      "surah": 51,
+      "ayah": 31,
+      "inQuran": 4706
+    },
+    "end": {
+      "surah": 57,
+      "ayah": 29,
+      "inQuran": 5104
+    },
+    "totalVerses": 399
+  },
+  {
+    "juz": 28,
+    "start": {
+      "surah": 58,
+      "ayah": 1,
+      "inQuran": 5105
+    },
+    "end": {
+      "surah": 66,
+      "ayah": 12,
+      "inQuran": 5241
+    },
+    "totalVerses": 137
+  },
+  {
+    "juz": 29,
+    "start": {
+      "surah": 67,
+      "ayah": 1,
+      "inQuran": 5242
+    },
+    "end": {
+      "surah": 77,
+      "ayah": 50,
+      "inQuran": 5672
+    },
+    "totalVerses": 431
+  },
+  {
+    "juz": 30,
+    "start": {
+      "surah": 78,
+      "ayah": 1,
+      "inQuran": 5673
+    },
+    "end": {
+      "surah": 114,
+      "ayah": 6,
+      "inQuran": 6236
+    },
+    "totalVerses": 564
+  }
+]

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Siluet masjid samar di pojok widget. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="132dp"
+    android:height="66dp"
+    android:viewportWidth="120"
+    android:viewportHeight="60">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M6,60 L6,18 L10,10 L14,18 L14,60 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M106,60 L106,18 L110,10 L114,18 L114,60 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M30,60 L30,36 L90,36 L90,60 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M32,36 A28,24 0 0 1 88,36 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M59,3 L61,3 L61,13 L59,13 Z" />
+</vector>

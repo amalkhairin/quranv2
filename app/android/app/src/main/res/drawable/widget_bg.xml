@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Latar widget jadwal sholat: emerald seperti kartu "Menuju ..." di beranda. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="315"
+        android:startColor="#12875F"
+        android:endColor="#08583F" />
+    <corners android:radius="@dimen/widget_radius" />
+</shape>
